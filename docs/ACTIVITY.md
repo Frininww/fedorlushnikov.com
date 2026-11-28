@@ -7,6 +7,11 @@
 
 ## 2026-11-29
 
+### 01:30 · Официальный знак Сколково в карточке Skolkovo Innovation Center
+- По просьбе Дины (чат семьи, 28.11): розовый знак «SKOLKOVO innovation center» (так пишет KidsDev) заменён на официальный: лаймовая плашка Sk + надпись Skolkovo серым (#4d5759). Плашка Sk взята из официального векторного логотипа Фонда «Сколково» (Wikimedia Commons), надпись английская набрана шрифтом Inter, потому что официального английского вектора не нашли.
+- KidsDev-карточка и плитка KidsDev не менялись: там остаётся знак KidsDev.
+- Файлы: `site/index.html` (symbol `o-skc`). Проверка: скриншоты Playwright 1440 и 390 px.
+
 ### 00:10 · Благодарственное письмо Kid Castle (Beyond the code)
 - В карточку «Teaching English» (Kid Castle, Ханчжоу) добавлены месяц (July 2026), возраст детей (3-5) и ссылка «Letter of appreciation» с превью письма. Письмо прислала Дина в чат семьи 28.11.
 - Файлы: `site/img/kidcastle-letter.webp`, `site/files/Fedor-Lushnikov-Kid-Castle-Letter.pdf`, `site/index.html`.
