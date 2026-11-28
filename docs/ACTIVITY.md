@@ -5,6 +5,14 @@
 
 ---
 
+## 2026-11-29
+
+### 00:10 · Благодарственное письмо Kid Castle (Beyond the code)
+- В карточку «Teaching English» (Kid Castle, Ханчжоу) добавлены месяц (July 2026), возраст детей (3-5) и ссылка «Letter of appreciation» с превью письма. Письмо прислала Дина в чат семьи 28.11.
+- Файлы: `site/img/kidcastle-letter.webp`, `site/files/Fedor-Lushnikov-Kid-Castle-Letter.pdf`, `site/index.html`.
+- Заодно на телефоне (до 560 px) логотипы карточек «Beyond» больше не вылезают за плашку: плашка во всю ширину над текстом.
+- Проверка: скриншоты Playwright 1440 и 390 px.
+
 ## 2026-11-28
 
 ### 07:10 · Раздел «Internship»: стажировка в MyTruv by Checkr и рекомендательное письмо
