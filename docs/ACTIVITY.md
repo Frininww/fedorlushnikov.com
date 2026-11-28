@@ -15,6 +15,11 @@
 
 ## 2026-11-28
 
+### ~22:35 · Официальный знак Сколково в Beyond the code (ветка `agent/skolkovo-logo`)
+- В карточке «Skolkovo Innovation Center» нарисованный значок заменён на официальный знак «Sk» Инновационного центра (из логотипа, который прислала Дина в чате, #613).
+- Файлы: `site/img/skolkovo-sk.webp` (новый), `site/index.html` (карточка + стиль `.thumb img.logo`).
+- Проверка: скриншоты 1440/390 не сняты (в окружении агента не запускается headless Chrome), нужно глазами после деплоя.
+
 ### 07:10 · Раздел «Internship»: стажировка в MyTruv by Checkr и рекомендательное письмо
 - Новая секция `#internship` между «Projects» и «On the pitch»: «Marketing analytics at MyTruv by Checkr», роль Student intern (с ноября 2026 по январь 2027), ментор Lev Avdoshin (Head of B2C Growth, Truv by Checkr), что делает (отзывы App Store MyTruv и 5 конкурентов, разметка болей через Claude, ручная проверка точности на 200 отзывах, бриф для маркетинга).
 - Рекомендательное письмо Льва: превью страницы `site/img/mytruv-letter.webp`, PDF `site/files/Fedor-Lushnikov-MyTruv-Recommendation.pdf` (кнопка «Read the letter» и клик по превью). В версии для сайта убрано число пользователей бота (правило от 24.11).
