@@ -7,6 +7,13 @@
 
 ## 2026-11-29
 
+### 23:45 · LockedIn вышел: v1.0.0 (PR #13)
+- LockedIn стал публичным, релиз v1.0.0 «First public version of LockedIn» (29.11, MIT, только исходники, нужен Python).
+- Доска в Story: «Ship LockedIn as a public release» перенесена из To do («next») в Done («v1.0 · Nov 2026»).
+- Карточка LockedIn: кнопка «Ask for a demo» → «LockedIn v1.0 on GitHub» (ссылка на релиз); пункт «code on GitHub» стал ссылкой на репозиторий, добавлено «open source under the MIT license». Текст пункта обёрнут в `span` (у `li` display:flex), стиль ссылки `.project ul li a`.
+- Слова «beta» в файлах сайта не было; убраны формулировки, где LockedIn выглядел невыпущенным.
+- Файл: `site/index.html`. Проверка: скриншоты headless Chrome 1440 и 500 px.
+
 ### 23:25 · LockedIn: 1,500 процессов; кнопки GitHub и LinkedIn в hero (PR #12)
 - LockedIn: «1,300+ games» → «1,500 game processes». В `windows_processes.py` LockedIn 1 508 имён процессов, уникальных игр 1 325, поэтому 1 500 — это процессы, а не игры. Плитка в `.stats` (счётчик `c1500`), подпись карточки в hero («3 apps · 1,500 game processes blocked»), `data-result` и пункт списка LockedIn («about 1,500 game processes (more than 1,300 games)»).
 - В hero под цитатой две кнопки-таблетки: GitHub (https://github.com/Frininww, тёмная) и LinkedIn (https://www.linkedin.com/in/fedorlushnikov, светлая с обводкой), классы `.hlinks` / `.hlink`, иконки — SVG-логотипы, стрелка поворачивается при наведении.
