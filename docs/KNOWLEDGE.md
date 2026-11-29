@@ -25,9 +25,9 @@
 ## Секции страницы (`site/index.html`)
 | id / класс | Содержание |
 |---|---|
-| `header.hero#top` | Имя, фото, цитата из эссе, карточки «Serenity & LockedIn» и «Next up: Moscow → USA» (Fall 2027, Computer Science BS, Class of 2031) |
+| `header.hero#top` | Имя, фото, цитата из эссе, под ней кнопки GitHub и LinkedIn (`.hlinks`), карточки «Serenity & LockedIn» и «Next up: Moscow → USA» (Fall 2027, Computer Science BS, Class of 2031) |
 | `.bands` | Бегущие ленты Build / Train / Focus… |
-| `section.stats` | Плитки с цифрами: 1300+ игр LockedIn, 3 года PSG Academy, All A's |
+| `section.stats` | Плитки с цифрами: 1500 игровых процессов LockedIn, 3 года PSG Academy, All A's |
 | `.orgs` | Лента логотипов: PSG Academy, MyTruv by Checkr, Cambridge, TOEFL, UWEE, Kid Castle, Skolkovo |
 | `#story` | «Short of breath, then Player of the Month.» + доска задач и таймлайн |
 | `#projects` | «Tools I built for real people»: Serenity, бот, LockedIn |
@@ -63,6 +63,8 @@
 - Telegram-бот: https://t.me/HealthScheduled_Bot
 
 ## Решения и договорённости
+- 2026-11-29: LockedIn — писать «1,500 game processes», не «1,500 games»: в списке 1 508 процессов, но 1 325 уникальных игр.
+- 2026-11-29: ссылки в hero — GitHub https://github.com/Frininww и LinkedIn https://www.linkedin.com/in/fedorlushnikov.
 - 2026-11-29: стажировка в MyTruv by Checkr: август 2026, один месяц (решение Льва 29.11, раньше было «ноябрь 2026 - январь 2027»). Так же в LinkedIn и в рекомендательном письме. Отдельный раздел `#internship` с письмом Льва, результаты стажировки добавить туда же. В письме на сайте нет числа пользователей бота.
 - 2026-11-27: год выпуска — Class of 2031 (поступление Fall 2027).
 - 2026-11-27: Инновационный центр Сколково — отдельная карточка в «Beyond the code», помимо KidsDev.

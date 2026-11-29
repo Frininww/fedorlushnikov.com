@@ -67,6 +67,18 @@ h1,h2,h3{font-family:var(--display);font-weight:700;letter-spacing:-.035em;line-
 .hq b{display:block;font:400 44px/0.6 var(--poster);color:var(--pitch);height:22px}
 .hq p{font:700 16px/1.3 var(--display);letter-spacing:0;text-transform:uppercase}
 .hq span{display:block;margin-top:10px;font-size:13px;color:var(--muted)}
+.hlinks{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.hlink{display:inline-flex;align-items:center;gap:10px;padding:6px 16px 6px 6px;border-radius:999px;font:600 14px var(--body);text-decoration:none;transition:transform .4s var(--ease),box-shadow .4s var(--ease),background .3s}
+.hlink .hl-ic{display:grid;place-items:center;width:32px;height:32px;margin:0;border-radius:50%}
+.hlink .hl-ic svg{width:16px;height:16px;fill:currentColor}
+.hlink .hl-arr{width:14px;height:14px;transform:rotate(-45deg);transition:transform .4s var(--ease)}
+.hlink:hover{transform:translateY(-2px);box-shadow:0 14px 28px -14px rgba(0,0,0,.45)}
+.hlink:hover .hl-arr{transform:rotate(0)}
+.hlink:focus-visible{outline:2px solid var(--pitch);outline-offset:3px}
+.hlink.gh{background:var(--ink);color:#fff}
+.hlink.gh .hl-ic{background:var(--lime);color:var(--lime-ink)}
+.hlink.li{background:var(--paper);color:var(--ink);border:1px solid var(--line)}
+.hlink.li .hl-ic{background:var(--pitch);color:#fff}
 .hnum{text-align:right;animation:fade .8s .8s both}
 .hnum b{display:block;font:400 clamp(80px,min(11vw,19vh),170px)/.85 var(--poster);color:transparent;-webkit-text-stroke:1.5px var(--ink);
   background:repeating-linear-gradient(135deg,var(--ink) 0 1.5px,transparent 1.5px 7px) 0 0/200% 200%;-webkit-background-clip:text;background-clip:text; }
@@ -146,7 +158,7 @@ section{padding:96px 0}
 .tile>span:not(.pill){display:block;margin-top:8px;font-size:14px;color:var(--dim);line-height:1.4}
 .count{counter-reset:n var(--n);animation:count 2s var(--ease) .3s both}
 .count::before{content:counter(n)}
-.count.c1300{--to:1300}.count.c3{--to:3}
+.count.c1500{--to:1500}.count.c3{--to:3}
 @keyframes count{from{--n:0}to{--n:var(--to)}}
 
 /* org logos */
@@ -572,6 +584,10 @@ section{padding:96px 0}
       <b>&ldquo;</b>
       <p>I should either drop this idea or work as hard as it takes to be the leading player.</p>
       <span>Fedor Lushnikov, college essay</span>
+      <div class="hlinks">
+        <a class="hlink gh" href="https://github.com/Frininww" target="_blank" rel="noopener"><span class="hl-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"/></svg></span>GitHub<svg class="i hl-arr" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <a class="hlink li" href="https://www.linkedin.com/in/fedorlushnikov" target="_blank" rel="noopener"><span class="hl-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg></span>LinkedIn<svg class="i hl-arr" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
     </div>
     <div class="hnum"><b>CS</b><span>Computer Science · Fall 2027</span></div>
   </div>
@@ -584,7 +600,7 @@ section{padding:96px 0}
     <a class="hcard proj" href="#projects">
       <span class="play"><svg class="i"><use href="#i-arrow"/></svg></span>
       <b>Serenity &amp; LockedIn</b>
-      <small>2 projects · 3 apps · 1,300+ games blocked</small>
+      <small>3 apps · 1,500 game processes blocked</small>
     </a>
     <a class="hcard next" href="#write">
       <div class="row"><span class="pill">Next up</span><span>Fall 2027</span></div>
@@ -604,7 +620,7 @@ section{padding:96px 0}
 <div class="light">
 <section class="stats" aria-label="Key numbers">
   <div class="wrap tiles">
-    <div class="tile glow reveal"><svg class="i ic"><use href="#i-code"/></svg><span class="pill">App</span><b><i class="count c1300" style="font-style:normal"></i>+</b><span>games LockedIn blocks during a focus session</span></div>
+    <div class="tile glow reveal"><svg class="i ic"><use href="#i-code"/></svg><span class="pill">App</span><b><i class="count c1500" style="font-style:normal"></i></b><span>game processes LockedIn blocks during a focus session</span></div>
     <div class="tile glow reveal"><svg class="i ic"><use href="#i-trophy"/></svg><span class="pill">Pitch</span><b><i class="count c3" style="font-style:normal"></i> years</b><span>of club soccer at PSG Academy Russia</span></div>
     <div class="tile glow reveal"><svg class="i ic"><use href="#i-cap"/></svg><span class="pill">School</span><b>All A's</b><span>grades 10 and 11, advanced Math, CS and Physics</span></div>
   </div>
@@ -756,7 +772,7 @@ section{padding:96px 0}
       </div>
     </article>
 
-    <article class="screen project glow reveal" data-role="Sole developer" data-result="1300+ games blocked">
+    <article class="screen project glow reveal" data-role="Sole developer" data-result="1,500 game processes blocked">
       <div class="shot">
         <img src="img/lockedin.webp" width="1000" height="747" alt="Fedor coding LockedIn in the school computer lab" loading="lazy">
         <span class="pill">Desktop app · Grade 11</span>
@@ -766,7 +782,7 @@ section{padding:96px 0}
         <div class="meta"><svg class="i"><use href="#i-clock"/></svg>Built for my school's computer labs</div>
         <p>Students in my school's computer labs kept playing games instead of following the lesson. I talked to our CS teacher and built an app that blocks games for a focus session of any length.</p>
         <ul>
-          <li>Detects and blocks more than 1,300 known games while a session runs</li>
+          <li>Detects and blocks about 1,500 game processes (more than 1,300 games) while a session runs</li>
           <li>Session length is adjustable, for a lesson or a long study block</li>
           <li>Built in Python with Flet, code on GitHub</li>
         </ul>
