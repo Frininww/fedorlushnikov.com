@@ -7,7 +7,7 @@
 
 ## 2026-11-29
 
-### 23:45 · LockedIn вышел: v1.0.0
+### 23:45 · LockedIn вышел: v1.0.0 (PR #13)
 - LockedIn стал публичным, релиз v1.0.0 «First public version of LockedIn» (29.11, MIT, только исходники, нужен Python).
 - Доска в Story: «Ship LockedIn as a public release» перенесена из To do («next») в Done («v1.0 · Nov 2026»).
 - Карточка LockedIn: кнопка «Ask for a demo» → «LockedIn v1.0 on GitHub» (ссылка на релиз); пункт «code on GitHub» стал ссылкой на репозиторий, добавлено «open source under the MIT license». Текст пункта обёрнут в `span` (у `li` display:flex), стиль ссылки `.project ul li a`.
