@@ -7,6 +7,10 @@
 
 ## 2026-11-29
 
+### 00:20 (30.11) · Кандидаты фото в синей форме PSG (ветка photos/psg-blue, без замены на сайте)
+- В `site/img/candidates/` пять webp: `hero-studio-mom-pick` (фото 1, которое Фёдор выбрал на главный экран), `hero-studio-v2`, `pitch`, `story`, `lockedin`. Сгенерированы по настоящим фото Фёдора, синяя форма с красной полосой, без номера и логотипов.
+- На сайте пока не используются: заменить `img/fedor-hero.webp`, `pitch.webp`, `story.webp`, `lockedin.webp` после «ок» Фёдора.
+
 ### 23:45 · LockedIn вышел: v1.0.0 (PR #13)
 - LockedIn стал публичным, релиз v1.0.0 «First public version of LockedIn» (29.11, MIT, только исходники, нужен Python).
 - Доска в Story: «Ship LockedIn as a public release» перенесена из To do («next») в Done («v1.0 · Nov 2026»).
