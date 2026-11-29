@@ -7,7 +7,7 @@
 
 ## 2026-11-29
 
-### 21:20 · Карточка PSG Academy Moscow в «Beyond the code»
+### 21:20 · Карточка PSG Academy Moscow в «Beyond the code» (PR #11)
 - Добавлена последняя карточка «PSG Academy Moscow» (Soccer | Grades 8 to 10) с логотипом `o-psg`: три года клубного футбола в PSG Academy Russia, Player of the Month 22/23 (факты из раздела «On the pitch»).
 - Широкая (`.wide`), как Сколково сверху: 8 карточек раскладываются без одиночной в последнем ряду.
 - Файл: `site/index.html`. Проверка: скриншоты headless Chrome 1440 и 500 px.
