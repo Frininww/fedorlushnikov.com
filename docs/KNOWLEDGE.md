@@ -33,7 +33,7 @@
 | `#projects` | «Tools I built for real people»: Serenity, бот, LockedIn |
 | `#internship` | «Marketing analytics at MyTruv by Checkr»: стажировка, ментор Lev Avdoshin, превью и PDF рекомендательного письма (`files/`) |
 | `#pitch` | «Soccer taught me discipline» |
-| `#beyond` | «Beyond the code: Music, teaching and travel». Карточки `.news-item`: Skolkovo Innovation Center (первая, широкая `.wide`), Choir «Rondo», Teaching English, Belt and Road Camp, Olympiad, Event volunteer, KidsDev |
+| `#beyond` | «Beyond the code: Music, teaching and travel». Карточки `.news-item`: Skolkovo Innovation Center (первая, широкая `.wide`), Choir «Rondo», Teaching English, Belt and Road Camp, Olympiad, Event volunteer, KidsDev, PSG Academy Moscow (последняя, широкая `.wide`) |
 | `#academics` | «School record»: оценки, TOEFL 100, Cambridge, олимпиада, KidsDev |
 | `footer#contact` | Контакты и форма |
 
