@@ -70,6 +70,7 @@
 - Telegram-бот: https://t.me/HealthScheduled_Bot
 
 ## Решения и договорённости
+- 2026-11-30: классы на сайте — в американской системе: российский N-й класс = (N+1)-й в США. 2026/27 учебный год = grade 12 (senior year).
 - 2026-11-30: основная тема сайта — синяя (цвета PSG, под новые фото в синей форме). Зелёная сохранена в теге `theme-green`.
 - 2026-11-29: LockedIn — писать «1,500 game processes», не «1,500 games»: в списке 1 508 процессов, но 1 325 уникальных игр.
 - 2026-11-29: ссылки в hero — GitHub https://github.com/Frininww и LinkedIn https://www.linkedin.com/in/fedorlushnikov.
