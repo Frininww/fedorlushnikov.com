@@ -7,6 +7,14 @@
 
 ## 2026-11-30
 
+### 16:40 · Рекомендательные письма Технопарка «Сколково» и KidsDev
+- Фёдор прислал два файла с одинаковым именем `Recommendation_Letter_Lushnikov_Fedor`: PDF — письмо Академии будущего KIDSDEV (ген. директор Леонтьева И.В., с подписью; учёба сентябрь–ноябрь 2026, 60+ часов, AI-проект, Demo Day), DOCX — письмо ООО «Технопарк «Сколково» (Дирекция образовательных и молодёжных программ; SK Challenge; без даты и ФИО подписанта).
+- KidsDev: PDF выложен как есть → `files/Fedor-Lushnikov-KidsDev-Recommendation.pdf`.
+- Сколково: PDF собран из DOCX без изменений текста (textutil → HTML, логотип «Sk Технопарк» из docx вернули на место, шрифты 12 pt, A4, печать Chrome) → `files/Fedor-Lushnikov-Technopark-Skolkovo-Recommendation.pdf`.
+- Превью первых страниц 1000 px: `img/skolkovo-letter.webp`, `img/kidsdev-letter.webp`.
+- В Beyond ссылки «Letter of recommendation» с превью (как у Kid Castle): в карточке Skolkovo Innovation Center — письмо Технопарка, в карточке KidsDev — письмо KidsDev.
+- Метаданные PDF проверены: личных данных нет. Проверка: скриншоты headless Chrome 1440 и 500 px.
+
 ### 12:50 · Классы переведены в американскую систему (PR #17)
 - Правило: российский N-й класс = американский (N+1)-й (в России 11 классов, в США 12; нынешний 11-й = 12th grade, senior year).
 - All A's: grades 10 and 11 → 11 and 12 (плитка, Academics, футер). Serenity: Grades 10-11 → 11-12 (пилюля и таймлайн). LockedIn: Grade 11 → 12 (пилюля и таймлайн). PSG: grades 8 to 10 → 9 to 11 (3 места). Олимпиада: since grade 8 → 9.
