@@ -13,7 +13,7 @@
 | Путь | Что там |
 |---|---|
 | `site/index.html` | Весь сайт: разметка, CSS и JS в одном файле |
-| `site/files/` | Документы для скачивания (рекомендательное письмо MyTruv, PDF) |
+| `site/files/` | Документы для скачивания (PDF): рекомендательные письма MyTruv, Технопарка «Сколково», KidsDev; благодарственное письмо Kid Castle. Превью страниц — `site/img/*-letter.webp` |
 | `site/img/` | Фото в `.webp` (hero, игрок, проекты, фон) |
 | `site/fonts/` | Шрифты woff2: Anton, Inter, Space Grotesk |
 | `site/CNAME` | Домен для GitHub Pages |
