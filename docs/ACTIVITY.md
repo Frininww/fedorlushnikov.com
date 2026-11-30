@@ -7,7 +7,7 @@
 
 ## 2026-11-30
 
-### 12:50 · Классы переведены в американскую систему
+### 12:50 · Классы переведены в американскую систему (PR #17)
 - Правило: российский N-й класс = американский (N+1)-й (в России 11 классов, в США 12; нынешний 11-й = 12th grade, senior year).
 - All A's: grades 10 and 11 → 11 and 12 (плитка, Academics, футер). Serenity: Grades 10-11 → 11-12 (пилюля и таймлайн). LockedIn: Grade 11 → 12 (пилюля и таймлайн). PSG: grades 8 to 10 → 9 to 11 (3 места). Олимпиада: since grade 8 → 9.
 - Хор: «Since grade 1 / since first grade» → «Since elementary school / since my first year of school» (без номера, чтобы не звучало как «не с начала школы»).
