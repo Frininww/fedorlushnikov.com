@@ -7,7 +7,7 @@
 
 ## 2026-11-30
 
-### 16:40 · Рекомендательные письма Технопарка «Сколково» и KidsDev
+### 16:40 · Рекомендательные письма Технопарка «Сколково» и KidsDev (PR #18)
 - Фёдор прислал два файла с одинаковым именем `Recommendation_Letter_Lushnikov_Fedor`: PDF — письмо Академии будущего KIDSDEV (ген. директор Леонтьева И.В., с подписью; учёба сентябрь–ноябрь 2026, 60+ часов, AI-проект, Demo Day), DOCX — письмо ООО «Технопарк «Сколково» (Дирекция образовательных и молодёжных программ; SK Challenge; без даты и ФИО подписанта).
 - KidsDev: PDF выложен как есть → `files/Fedor-Lushnikov-KidsDev-Recommendation.pdf`.
 - Сколково: PDF собран из DOCX без изменений текста (textutil → HTML, логотип «Sk Технопарк» из docx вернули на место, шрифты 12 pt, A4, печать Chrome) → `files/Fedor-Lushnikov-Technopark-Skolkovo-Recommendation.pdf`.
